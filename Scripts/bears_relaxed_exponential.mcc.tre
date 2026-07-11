@@ -1,0 +1,21 @@
+#NEXUS
+
+	Begin taxa;
+	Dimensions ntax=10;
+	Taxlabels
+		Ailuropoda_melanoleuca
+		Arctodus_simus
+		Helarctos_malayanus
+		Melursus_ursinus
+		Tremarctos_ornatus
+		Ursus_americanus
+		Ursus_arctos
+		Ursus_maritimus
+		Ursus_spelaeus
+		Ursus_thibetanus
+		;
+End;
+
+Begin trees;
+tree TREE1 = [&R]((((((Ursus_americanus[&index=2]:0.246463,Ursus_thibetanus[&index=7]:0.246463)[&index=11,age_95%_HPD={0.07166,0.45053}]:0.100462[&posterior=0.760826],Helarctos_malayanus[&index=3]:0.346925)[&index=12,age_95%_HPD={0.128875,0.609597}]:0.109638[&posterior=0.990673],Melursus_ursinus[&index=6]:0.456562)[&index=13,age_95%_HPD={0.207122,0.768392}]:0.109220[&posterior=0.838774],(Ursus_arctos[&index=5]:0.181212,Ursus_maritimus[&index=4]:0.181212)[&index=14,age_95%_HPD={0.011542,0.455072}]:0.384570[&posterior=1.000000])[&index=15,age_95%_HPD={0.266927,0.89123}]:0.083644[&posterior=1.000000],Ursus_spelaeus[&index=1]:0.649426)[&index=16,age_95%_HPD={0.36776,0.959491}]:0.350574[&posterior=0.928714],((Arctodus_simus[&index=8]:0.427021,Tremarctos_ornatus[&index=10]:0.427021)[&index=17,age_95%_HPD={0.118745,0.769411}]:0.356461[&posterior=0.984677],Ailuropoda_melanoleuca[&index=9]:0.783482)[&index=18,age_95%_HPD={0.532775,0.999193}]:0.216518[&posterior=0.592938])[&index=19,age_95%_HPD={1,1}]:0.000000[&posterior=1.000000];
+End;
