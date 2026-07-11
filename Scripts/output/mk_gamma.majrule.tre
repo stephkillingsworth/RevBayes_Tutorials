@@ -1,0 +1,38 @@
+#NEXUS
+
+	Begin taxa;
+	Dimensions ntax=27;
+	Taxlabels
+		Asturicystis_havliceki
+		Asturicystis_jaekeli
+		Ctenocystis_utahensis
+		Davidocinctus_pembrokensis
+		Elliptocinctus_barrandei
+		Elliptocinctus_vizcainoi
+		Graciacystis_ambigua
+		Gyrocystis_badulesiensis
+		Gyrocystis_cruzae
+		Gyrocystis_erecta
+		Gyrocystis_platessa
+		Gyrocystis_testudiformis
+		Lignanicystis_barriosensis
+		Ludwigicinctus_truncatus
+		Nelegerocystis_ivantzovi
+		Progyrocystis_disjuncta
+		Protocinctus_mansillaensis
+		Rozanovicystis_triangularis
+		Sotocinctus_ubaghsi
+		Sucocystis_acrofera
+		Sucocystis_bretoni
+		Sucocystis_theronensis
+		Trochocystites_bohemicus
+		Trochocystoides_parvus
+		Undatacinctus_melendezi
+		Undatacinctus_quadricornuta
+		Undatacinctus_undata
+		;
+End;
+
+Begin trees;
+tree TREE1 = [&U](Ctenocystis_utahensis[&index=27]:0.068349[&brlen_95%_HPD={8e-06,0.186431}],Gyrocystis_platessa[&index=26]:0.021698[&brlen_95%_HPD={1e-05,0.083834}],Gyrocystis_testudiformis[&index=25]:0.099663[&brlen_95%_HPD={0.010179,0.201937}],Gyrocystis_cruzae[&index=24]:0.016899[&brlen_95%_HPD={3e-06,0.070897}],Progyrocystis_disjuncta[&index=23]:0.059604[&brlen_95%_HPD={8e-06,0.154876}],Protocinctus_mansillaensis[&index=22]:0.130698[&brlen_95%_HPD={0.001461,0.272783}],Elliptocinctus_barrandei[&index=21]:0.035125[&brlen_95%_HPD={5.1e-05,0.109626}],Elliptocinctus_vizcainoi[&index=20]:0.084996[&brlen_95%_HPD={0.000318,0.184728}],Lignanicystis_barriosensis[&index=19]:0.222695[&brlen_95%_HPD={0.001912,0.381453}],Sucocystis_acrofera[&index=18]:0.075507[&brlen_95%_HPD={0.004833,0.164681}],Asturicystis_jaekeli[&index=17]:0.069224[&brlen_95%_HPD={4.3e-05,0.166839}],Sotocinctus_ubaghsi[&index=16]:0.033217[&brlen_95%_HPD={1e-05,0.113446}],Trochocystites_bohemicus[&index=15]:0.115095[&brlen_95%_HPD={7.8e-05,0.276946}],Trochocystoides_parvus[&index=14]:0.065936[&brlen_95%_HPD={1.6e-05,0.203161}],Graciacystis_ambigua[&index=13]:0.162344[&brlen_95%_HPD={0.000343,0.323644}],Asturicystis_havliceki[&index=12]:0.056061[&brlen_95%_HPD={2.8e-05,0.247391}],Nelegerocystis_ivantzovi[&index=11]:0.055902[&brlen_95%_HPD={3e-06,0.249046}],Rozanovicystis_triangularis[&index=10]:0.056954[&brlen_95%_HPD={5e-06,0.247766}],Davidocinctus_pembrokensis[&index=9]:0.055988[&brlen_95%_HPD={1e-06,0.255935}],(Undatacinctus_undata[&index=8]:0.021298[&brlen_95%_HPD={0,0.080885}],Undatacinctus_melendezi[&index=7]:0.021471[&brlen_95%_HPD={1.2e-05,0.074304}])[&index=28]:0.107375[&posterior=0.927086,brlen_95%_HPD={0.004061,0.215912}],(Gyrocystis_badulesiensis[&index=6]:0.023044[&brlen_95%_HPD={1e-06,0.095666}],Gyrocystis_erecta[&index=5]:0.015093[&brlen_95%_HPD={4e-06,0.068584}])[&index=29]:0.107679[&posterior=0.872967,brlen_95%_HPD={0.000276,0.234893}],(Sucocystis_theronensis[&index=4]:0.042639[&brlen_95%_HPD={0.000891,0.105504}],Sucocystis_bretoni[&index=3]:0.025773[&brlen_95%_HPD={4.9e-05,0.076773}])[&index=30]:0.040403[&posterior=0.747401,brlen_95%_HPD={1.5e-05,0.114784}],(Undatacinctus_quadricornuta[&index=2]:0.077407[&brlen_95%_HPD={0.00052,0.178015}],Ludwigicinctus_truncatus[&index=1]:0.102922[&brlen_95%_HPD={0.000795,0.222983}])[&index=31]:0.076031[&posterior=0.702613,brlen_95%_HPD={0.000591,0.180464}])[&index=32]:0.000000[&posterior=1.000000];
+End;
