@@ -1,0 +1,38 @@
+# Load files
+taxa <- readTaxonData("../Data/bears_taxa.tsv")
+cytb <- readDiscreteCharacterData("../Data/bears_cytb.nex")
+morpho <- readDiscreteCharacterData("../Data/bears_morphology.nex")
+
+# Add missing taxa
+cytb.addMissingTaxa( taxa )
+morpho.addMissingTaxa( taxa )
+
+# Create helper variables
+n_taxa <- taxa.size()
+
+moves = VectorMoves()
+
+# Source Model Scripts
+source("model_FBDP.Rev") # FBD tree prior
+
+source("model_UExp.Rev") # UExp relaxed clock
+
+source("model_GTRG.Rev") # Molecular substitution model (GTR+G)
+
+source("model_Morph.Rev") # Morphological character change model
+
+# Create Model Object
+mymodel = model(sf)
+
+# Specify Monitors and Output Filenames
+monitors = VectorMonitors()
+
+monitors.append( mnModel(filename="output/bears.log", printgen=10) )
+monitors.append( mnFile(filename="output/bears.trees", printgen=10, pruned_tree) )
+monitors.append( mnScreen(printgen=10, age_extant, num_samp_anc, origin_time) )
+
+# Set up the MCMC
+mymcmc = mcmc(mymodel, monitors, moves)
+
+mymcmc.run(generations=10000)
+q() 
